@@ -1,7 +1,6 @@
 # Evan Hodges
 
 <pre>
-Senior at Auburn University.
-Pursuing a Bachelor of Science in Computer Science and a certificate in Artificial Intelligence Engineering.
+Auburn University (2022–2026): Obtained a Bachelor of Science in Computer Science with a Certificate in Artificial Intelligence Engineering.
 
-# Currently undergoing major edits.
+# Github currently undergoing major edits.
